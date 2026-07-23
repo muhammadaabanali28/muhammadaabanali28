@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/YOUR_GITHUB_USER_ID?v=4" width="180" style="border-radius:50%;" />
+</p>
 # 💫 About Me:
 🔭 I'm currently working on improving my frontend development skills through real-world projects.<br><br>👯 I'm looking to collaborate on open-source and beginner-friendly web development projects.<br><br>🤝 I'm looking for help with backend architecture and best development practices.<br><br>🌱 I'm currently learning Node.js, Express.js, and MongoDB to become a Full Stack Developer.<br><br>💬 Ask me about HTML, CSS, JavaScript, React, and responsive web development.<br><br>⚡ Fun fact: I believe the best way to learn programming is by building projects consistently.
 
